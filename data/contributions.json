@@ -1,9 +1,9 @@
 {
   "username": "justcallmelightt",
-  "generated_at": "2026-12-06T15:37:53+00:00",
+  "generated_at": "2026-12-08T18:20:43+00:00",
   "range": {
     "from": "2025-12-07",
-    "to": "2026-12-06"
+    "to": "2026-12-08"
   },
   "days": [
     {
@@ -1830,11 +1830,21 @@
       "date": "2026-12-06",
       "count": 3,
       "level": 1
+    },
+    {
+      "date": "2026-12-07",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-08",
+      "count": 0,
+      "level": 0
     }
   ],
   "stats": {
     "total": 1512,
-    "current_streak": 1,
+    "current_streak": 0,
     "longest_streak": 20,
     "best_day": {
       "date": "2026-07-03",
